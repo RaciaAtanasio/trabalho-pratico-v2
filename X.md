@@ -14,7 +14,7 @@
 ## Resultado
 
     
- <img width="900" alt="Paragem 1" src=https:https://github.com/RaciaAtanasio/trabalho-pratico-v2/blob/6211e3f233ff955176f8c05811112c7a520073f8/viagem%20no%20tempo%20resultado.jpg />
+ <img width="900" alt="Paragem 1" src= />
 
     
  
