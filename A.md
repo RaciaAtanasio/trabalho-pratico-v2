@@ -11,14 +11,10 @@
 
 ---
 
-## Resultado
+## Resultado(fase intermédia e fase final)
 
-<table>
-  <tr>
-    <th align="center">Final</th>
-    <th align="center">Alternativa</th>
     
- <img width="900" alt="Paragem 1" src=https: />
+ <img width="900" alt="Paragem 1" src=https://github.com/RaciaAtanasio/trabalho-pratico-v2/blob/f9509fd2cf3dbcb1e74996b5dbcb426501de0b20/passo%20interm%C3%A9dio-resultado.jpeg />
 
     
  
