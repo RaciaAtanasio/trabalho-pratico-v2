@@ -18,8 +18,6 @@
     <th align="center">Final</th>
     <th align="center">Alternativa</th>
   </tr>
-  <tr>
-    <td><img width="400" alt="CapaDisco" src=</td>
-    <td><img width="400" alt="CapaDisco-Alternativa" src="https://github.com/user-attachments/assets/0c8ebb45-7fca-49f1-b157-70593a535439" /></td>
+  <tr>https://github.com/RaciaAtanasio/trabalho-pratico-v2/blob/c89f7f1f1ce6dd1f1c7225d9a6eff4575ba81f2b/passo%20interm%C3%A9dio-resultado.jpeg"https://github.com/user-attachments/assets/0c8ebb45-7fca-49f1-b157-70593a535439" /></td>
   </tr>
 </table>
