@@ -11,10 +11,10 @@
 
 ---
 
-## Resultado(fase intermédia e fase final)
+## Resultado
 
     
- <img width="900" alt="Paragem 1" src= />
+ <img width="900" alt="Paragem 1" src=https://github.com/RaciaAtanasio/trabalho-pratico-v2/blob/9b13d178f484da7b5be83b1f087631b84335bafb/LUXURY_revista_final.jpg/>
 
     
  
