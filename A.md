@@ -1,6 +1,6 @@
 <div align="center">
 
-# Exercício C — Capa de Álbum
+# Exercício A — Fases de dia-noite
 
 </div>
 
