@@ -16,10 +16,9 @@ https://i.pinimg.com/736x/c3/5b/89/c35b892b5e0c7f737e6817a0ff46b23b.jpg
 
 ---
 
-## Resultado(fase intermédia e fase final)
+## Resultado
 
-    
- <img width="900" alt="Paragem 1" src=https:https://github.com/RaciaAtanasio/trabalho-pratico-v2/blob/62b85d98eccd3ae6edc8dbbff9d70df345b4f39f/Pintura%20resultado.jpeg />
+<img width="900" alt="Paragem 1" src= https://github.com/RaciaAtanasio/trabalho-pratico-v2/blob/d2404c8ed9e450d83cbfe880ab3ef80dbab43bbd/Pintura%20resultado.jpeg />
 
     
  
